@@ -1,0 +1,195 @@
+{% extends 'base.html' %}
+
+{% block title %}Music Classes & Instruments - Sa Re Ga Ma Pa Music Academy{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <div class="container">
+        <h1>Our Music Classes</h1>
+        <p>Discover the variety of instruments and music classes we offer for all ages and skill levels.</p>
+    </div>
+</section>
+
+<section class="classes-overview">
+    <div class="container">
+        <div class="section-header">
+            <h2>Instrument Lessons</h2>
+            <p>We offer comprehensive instruction in a wide range of instruments, with programs tailored to each student's goals and learning pace.</p>
+        </div>
+        
+        <div class="instruments-grid">
+            {% for instrument in instruments %}
+            <div class="instrument-detail-card" id="{{ instrument.name.lower() }}">
+                <div class="instrument-image">
+                    <img src="{{ url_for('static', filename='images/' + instrument.image) }}" alt="{{ instrument.name }} Classes">
+                </div>
+                <div class="instrument-info">
+                    <h3>{{ instrument.name }}</h3>
+                    <p>{{ instrument.description }}</p>
+                    <h4>What You'll Learn:</h4>
+                    <ul>
+                        <li>Proper technique and posture</li>
+                        <li>Music reading and theory</li>
+                        <li>Repertoire across various styles</li>
+                        <li>Performance skills and musicality</li>
+                    </ul>
+                    <div class="class-details">
+                        <div class="detail">
+                            <strong>Ages:</strong> All ages (5+)
+                        </div>
+                        <div class="detail">
+                            <strong>Levels:</strong> Beginner to Advanced
+                        </div>
+                        <div class="detail">
+                            <strong>Lesson Length:</strong> 30, 45, or 60 minutes
+                        </div>
+                    </div>
+                    <a href="{{ url_for('contact') }}" class="btn btn-primary">Inquire About {{ instrument.name }} Lessons</a>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+
+<section class="class-formats">
+    <div class="container">
+        <div class="section-header">
+            <h2>Class Formats</h2>
+            <p>We offer various instructional formats to meet your learning style and schedule.</p>
+        </div>
+        <div class="formats-grid">
+            <div class="format-card">
+                <div class="format-icon">
+                    <i class="fas fa-user"></i>
+                </div>
+                <h3>Private Lessons</h3>
+                <p>One-on-one instruction tailored to your specific needs and learning pace.</p>
+                <ul>
+                    <li>Personalized curriculum</li>
+                    <li>Flexible scheduling</li>
+                    <li>Focused attention</li>
+                    <li>Custom progress tracking</li>
+                </ul>
+            </div>
+            <div class="format-card">
+                <div class="format-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>Group Classes</h3>
+                <p>Learn alongside peers in a collaborative and social environment.</p>
+                <ul>
+                    <li>Collaborative learning</li>
+                    <li>Ensemble practice</li>
+                    <li>More affordable option</li>
+                    <li>Built-in performance opportunities</li>
+                </ul>
+            </div>
+            <div class="format-card">
+                <div class="format-icon">
+                    <i class="fas fa-laptop"></i>
+                </div>
+                <h3>Online Lessons</h3>
+                <p>Quality music instruction from the comfort of your home.</p>
+                <ul>
+                    <li>No commute required</li>
+                    <li>Record lessons for review</li>
+                    <li>Learn from anywhere</li>
+                    <li>Same quality instruction</li>
+                </ul>
+            </div>
+            <div class="format-card">
+                <div class="format-icon">
+                    <i class="fas fa-calendar-alt"></i>
+                </div>
+                <h3>Workshops & Camps</h3>
+                <p>Intensive, short-term learning experiences focused on specific skills.</p>
+                <ul>
+                    <li>Immersive experience</li>
+                    <li>Themed sessions</li>
+                    <li>Seasonal availability</li>
+                    <li>Performance showcase</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="age-groups">
+    <div class="container">
+        <div class="section-header">
+            <h2>Programs for All Ages</h2>
+            <p>We have specialized programs designed for different age groups and learning stages.</p>
+        </div>
+        <div class="age-groups-grid">
+            <div class="age-group-card">
+                <h3>Children (Ages 5-12)</h3>
+                <p>Fun, engaging lessons that build a solid foundation while keeping young learners motivated.</p>
+                <ul>
+                    <li>Age-appropriate teaching methods</li>
+                    <li>Focus on fundamentals</li>
+                    <li>Engaging, game-based learning</li>
+                    <li>Regular progress celebrations</li>
+                </ul>
+            </div>
+            <div class="age-group-card">
+                <h3>Teens (Ages 13-17)</h3>
+                <p>Programs that challenge developing musicians and connect with their musical interests.</p>
+                <ul>
+                    <li>Contemporary repertoire options</li>
+                    <li>Performance opportunities</li>
+                    <li>More advanced techniques</li>
+                    <li>Ensemble and band options</li>
+                </ul>
+            </div>
+            <div class="age-group-card">
+                <h3>Adults (18+)</h3>
+                <p>It's never too late to learn! Adult-focused instruction that respects your goals and schedule.</p>
+                <ul>
+                    <li>Flexible scheduling</li>
+                    <li>Goal-oriented learning</li>
+                    <li>Customized pace</li>
+                    <li>Adult-centered approach</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="faq">
+    <div class="container">
+        <div class="section-header">
+            <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-grid">
+            <div class="faq-item">
+                <h3>Do I need to own an instrument before starting lessons?</h3>
+                <p>While having your own instrument is ideal for practice, we can provide recommendations for rentals or purchases based on your budget and commitment level.</p>
+            </div>
+            <div class="faq-item">
+                <h3>How often should I take lessons?</h3>
+                <p>Most students attend weekly lessons. Consistency is key to musical progress, but we can accommodate bi-weekly lessons for some situations.</p>
+            </div>
+            <div class="faq-item">
+                <h3>How much should I practice?</h3>
+                <p>Practice recommendations vary by age and level, but generally 15-30 minutes daily for beginners, increasing as skills develop.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Can I switch instruments if I change my mind?</h3>
+                <p>Absolutely! Many musical skills are transferable, and we encourage exploration to find the right instrument for you.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <div class="container">
+        <div class="cta-content">
+            <h2>Ready to Start Your Musical Journey?</h2>
+            <p>Contact us today to schedule a free consultation and find the perfect class for you.</p>
+            <a href="{{ url_for('contact') }}" class="btn btn-primary btn-large">Get Started Now</a>
+        </div>
+    </div>
+</section>
+{% endblock %}
+

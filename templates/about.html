@@ -1,0 +1,164 @@
+{% extends 'base.html' %}
+
+{% block title %}About Sa Re Ga Ma Pa Music Academy{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <div class="container">
+        <h1>About Our School</h1>
+        <p>Learn about our history, mission, and our dedicated team of music instructors.</p>
+    </div>
+</section>
+
+<section class="about-story">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-image">
+                <img src="{{ url_for('static', filename='images/school-building.jpg') }}" alt="Sa Re Ga Ma Pa Music Academy Building">
+            </div>
+            <div class="about-content">
+                <h2>Our Story</h2>
+                <p>Sa Re Ga Ma Pa Music Academy was founded in 2024 by acclaimed concert pianist Maria Rodriguez and conductor David Chen with a vision to create a nurturing environment where students of all ages could discover and develop their musical talents.</p>
+                <p>What began as a small studio with just three instructors has grown into a comprehensive music education center with over 15 professional instructors teaching various instruments and serving hundreds of students each year.</p>
+                <p>Our school has become known for both our excellent technical instruction and our emphasis on developing a deep appreciation for music that lasts a lifetime.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="mission-vision">
+    <div class="container">
+        <div class="mission-vision-grid">
+            <div class="mission-box">
+                <h2>Our Mission</h2>
+                <p>To inspire and nurture a lifelong love of music through exceptional education, performance opportunities, and community engagement.</p>
+            </div>
+            <div class="vision-box">
+                <h2>Our Vision</h2>
+                <p>To be recognized as a premier music education center that fosters creativity, technical excellence, and artistic expression in every student.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="our-values">
+    <div class="container">
+        <div class="section-header">
+            <h2>Our Core Values</h2>
+        </div>
+        <div class="values-grid">
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h3>Passion</h3>
+                <p>We believe in fostering a genuine love for music and musical expression.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fas fa-award"></i>
+                </div>
+                <h3>Excellence</h3>
+                <p>We strive for the highest standards in musical instruction and performance.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>Community</h3>
+                <p>We create a supportive musical community where students feel they belong.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fas fa-lightbulb"></i>
+                </div>
+                <h3>Creativity</h3>
+                <p>We encourage innovative thinking and personal artistic expression.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="our-team">
+    <div class="container">
+        <div class="section-header">
+            <h2>Meet Our Instructors</h2>
+            <p>Our faculty consists of professional musicians and educators passionate about teaching.</p>
+        </div>
+        <div class="team-grid">
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="{{ url_for('static', filename='images/teacher-1.jpg') }}" alt="Maria Rodriguez">
+                </div>
+                <h3>Maria Rodriguez</h3>
+                <p class="team-title">Piano Instructor & Founder</p>
+                <p>Maria holds a Master's degree in Piano Performance from Juilliard and has over 25 years of teaching experience.</p>
+            </div>
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="{{ url_for('static', filename='images/teacher-2.jpg') }}" alt="David Chen">
+                </div>
+                <h3>David Chen</h3>
+                <p class="team-title">Violin Instructor & Co-Founder</p>
+                <p>With a background in symphony orchestra and chamber music, David brings classical expertise to his teaching.</p>
+            </div>
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="{{ url_for('static', filename='images/teacher-3.jpg') }}" alt="James Wilson">
+                </div>
+                <h3>James Wilson</h3>
+                <p class="team-title">Guitar Instructor</p>
+                <p>James specializes in multiple guitar styles including classical, jazz, rock, and contemporary.</p>
+            </div>
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="{{ url_for('static', filename='images/teacher-4.jpg') }}" alt="Sophia Lee">
+                </div>
+                <h3>Sophia Lee</h3>
+                <p class="team-title">Vocal Instructor</p>
+                <p>Sophia has performed professionally in opera and musical theater and teaches proper vocal technique.</p>
+            </div>
+        </div>
+        <div class="team-cta">
+            <a href="{{ url_for('contact') }}" class="btn btn-secondary">Meet Our Full Team</a>
+        </div>
+    </div>
+</section>
+
+<section class="achievements">
+    <div class="container">
+        <div class="section-header">
+            <h2>Our Achievements</h2>
+        </div>
+        <div class="achievements-grid">
+            <div class="achievement-card">
+                <div class="achievement-number">2,500+</div>
+                <p>Students Taught</p>
+            </div>
+            <div class="achievement-card">
+                <div class="achievement-number">15+</div>
+                <p>Professional Instructors</p>
+            </div>
+            <div class="achievement-card">
+                <div class="achievement-number">30+</div>
+                <p>Competition Winners</p>
+            </div>
+            <div class="achievement-card">
+                <div class="achievement-number">200+</div>
+                <p>Annual Performances</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <div class="container">
+        <div class="cta-content">
+            <h2>Join Our Musical Family</h2>
+            <p>Experience the difference that quality music education can make in your life.</p>
+            <a href="{{ url_for('contact') }}" class="btn btn-primary btn-large">Contact Us Today</a>
+        </div>
+    </div>
+</section>
+{% endblock %}
+

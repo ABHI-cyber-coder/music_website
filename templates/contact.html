@@ -1,0 +1,150 @@
+{% extends 'base.html' %}
+
+{% block title %}Contact Us - Sa Re Ga Ma Pa Music Academy{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <div class="container">
+        <h1>Contact Us</h1>
+        <p>Get in touch with our team to schedule lessons or ask questions about our programs.</p>
+    </div>
+</section>
+
+<section class="contact-info">
+    <div class="container">
+        <div class="contact-grid">
+            <div class="contact-form-container">
+                <h2>Send Us a Message</h2>
+                {% with messages = get_flashed_messages(with_categories=true) %}
+                    {% if messages %}
+                        {% for category, message in messages %}
+                            <div class="alert alert-{{ category }}">
+                                {{ message }}
+                            </div>
+                        {% endfor %}
+                    {% endif %}
+                {% endwith %}
+                
+                <form action="{{ url_for('contact') }}" method="post" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="interest">I'm interested in:</label>
+                        <select id="interest" name="interest">
+                            <option value="piano">Piano Lessons</option>
+                            <option value="guitar">Guitar Lessons</option>
+                            <option value="violin">Violin Lessons</option>
+                            <option value="drums">Drum Lessons</option>
+                            <option value="voice">Vocal Lessons</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <div class="form-group full-width">
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                    </div>
+                </form>
+            </div>
+            
+            <div class="contact-details">
+                <h2>Our Location</h2>
+                <div class="location-map">
+                    <!-- Replace with an actual map embed in production -->
+                    <img src="{{ url_for('static', filename='images/map.jpg') }}" alt="Map to Sa Re Ga Ma Pa Music Academy">
+                </div>
+                <div class="contact-info-details">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Address</h3>
+                            <p>{{ location.address }}</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Phone</h3>
+                            <p>{{ location.phone }}</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Email</h3>
+                            <p>{{ location.email }}</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h3>Hours</h3>
+                            <p>{{ location.hours }}</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="faq">
+    <div class="container">
+        <div class="section-header">
+            <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-grid">
+            <div class="faq-item">
+                <h3>How do I get started with lessons?</h3>
+                <p>Contact us through this form or by phone to schedule a free consultation. We'll discuss your goals and recommend the best instructor and program for you.</p>
+            </div>
+            <div class="faq-item">
+                <h3>What are your rates?</h3>
+                <p>Lesson rates vary based on lesson length, instructor, and format (private vs. group). Contact us for specific pricing information.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Do you offer trial lessons?</h3>
+                <p>Yes! We offer a complimentary 30-minute consultation and mini-lesson to new students to ensure a good fit before committing.</p>
+            </div>
+            <div class="faq-item">
+                <h3>What is your cancellation policy?</h3>
+                <p>We require 24-hour notice for lesson cancellations to avoid being charged for the lesson. Emergency situations are handled on a case-by-case basis.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="newsletter">
+    <div class="container">
+        <div class="newsletter-box">
+            <h2>Subscribe to Our Newsletter</h2>
+            <p>Stay updated on upcoming events, workshops, and music school news.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Your email address" required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </div>
+</section>
+{% endblock %}
+

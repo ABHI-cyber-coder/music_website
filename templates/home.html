@@ -1,0 +1,146 @@
+{% extends 'base.html' %}
+
+{% block title %}Sa Re Ga Ma Pa Music Academy - Inspiring Musical Excellence{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <h1>Discover Your Musical Potential</h1>
+            <p>Expert instruction in piano, guitar, violin, drums, and vocals for all ages and skill levels.</p>
+            <div class="hero-buttons">
+                <a href="{{ url_for('instruments') }}" class="btn btn-primary">Explore Classes</a>
+                <a href="{{ url_for('contact') }}" class="btn btn-secondary">Contact Us</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="features">
+    <div class="container">
+        <div class="section-header">
+            <h2>Why Choose Sa Re Ga Ma Pa Music Academy?</h2>
+            <p>We provide a supportive environment where students can grow and thrive in their musical journey.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+                <h3>Expert Teachers</h3>
+                <p>Our instructors are professional musicians with degrees in music education and performance.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>All Ages Welcome</h3>
+                <p>Programs designed for children, teens, adults, and seniors with age-appropriate methods.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-star"></i>
+                </div>
+                <h3>Personalized Learning</h3>
+                <p>Customized lesson plans based on your musical interests, goals, and learning style.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-calendar-alt"></i>
+                </div>
+                <h3>Flexible Scheduling</h3>
+                <p>Choose from weekday, evening, or weekend lessons to fit your busy lifestyle.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="instruments-preview">
+    <div class="container">
+        <div class="section-header">
+            <h2>Our Classes</h2>
+            <p>Explore our wide range of music lessons and find the perfect instrument for you.</p>
+        </div>
+        <div class="instruments-grid">
+            <div class="instrument-card">
+                <div class="instrument-image">
+                    <img src="{{ url_for('static', filename='images/piano.jpg') }}" alt="Piano Classes">
+                </div>
+                <h3>Piano</h3>
+                <p>From classical to contemporary, develop technique and musicality.</p>
+                <a href="{{ url_for('instruments') }}#piano" class="btn btn-outline">Learn More</a>
+            </div>
+            <div class="instrument-card">
+                <div class="instrument-image">
+                    <img src="{{ url_for('static', filename='images/guitar.jpg') }}" alt="Guitar Classes">
+                </div>
+                <h3>Guitar</h3>
+                <p>Acoustic, electric, or bass guitar lessons for all skill levels.</p>
+                <a href="{{ url_for('instruments') }}#guitar" class="btn btn-outline">Learn More</a>
+            </div>
+            <div class="instrument-card">
+                <div class="instrument-image">
+                    <img src="{{ url_for('static', filename='images/violin.jpg') }}" alt="Violin Classes">
+                </div>
+                <h3>Violin</h3>
+                <p>Master this elegant string instrument with proper technique.</p>
+                <a href="{{ url_for('instruments') }}#violin" class="btn btn-outline">Learn More</a>
+            </div>
+            <div class="instrument-card">
+                <div class="instrument-image">
+                    <img src="{{ url_for('static', filename='images/view-more.jpg') }}" alt="More Classes">
+                </div>
+                <h3>And More...</h3>
+                <p>Explore our full range of instrument classes and vocal training.</p>
+                <a href="{{ url_for('instruments') }}" class="btn btn-outline">View All</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="testimonials">
+    <div class="container">
+        <div class="section-header">
+            <h2>What Our Students Say</h2>
+            <p>Read testimonials from our community of music students.</p>
+        </div>
+        <div class="testimonial-slider">
+            <div class="testimonial-slide">
+                <div class="testimonial-content">
+                    <p>"My daughter has been taking piano lessons here for two years. The instructors are patient and encouraging, and her progress has been remarkable!"</p>
+                    <div class="testimonial-author">
+                        <p><strong>Sarah Johnson</strong><br>Parent of Piano Student</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-slide">
+                <div class="testimonial-content">
+                    <p>"As an adult beginner, I was nervous about learning the guitar, but my instructor made me feel comfortable from day one. Now I play regularly and love it!"</p>
+                    <div class="testimonial-author">
+                        <p><strong>Michael Thompson</strong><br>Guitar Student</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-slide">
+                <div class="testimonial-content">
+                    <p>"The violin program here is exceptional. The technique and theory I've learned have helped me win a spot in our city's youth orchestra."</p>
+                    <div class="testimonial-author">
+                        <p><strong>Emma Rodriguez</strong><br>Violin Student</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <div class="container">
+        <div class="cta-content">
+            <h2>Ready to Begin Your Musical Journey?</h2>
+            <p>Schedule a free consultation to discuss your goals and find the perfect class for you.</p>
+            <a href="{{ url_for('contact') }}" class="btn btn-primary btn-large">Get Started Today</a>
+        </div>
+    </div>
+</section>
+{% endblock %}
+

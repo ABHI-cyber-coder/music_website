@@ -1,0 +1,100 @@
+{% extends 'base.html' %}
+
+{% block title %}Video Samples - Sa Re Ga Ma Pa Music Academy{% endblock %}
+
+{% block content %}
+<section class="page-header">
+    <div class="container">
+        <h1>Video Samples</h1>
+        <p>`Watch performances from our students and teachers to experience the quality of our music education.</p>
+    </div>
+</section>
+
+<section class="instrument-demos">
+    <div class="container">
+        <div class="section-header">
+            <h2>Vocal Demonstrations</h2>
+            <p>Warm-ups, breathing, and foundational vocal techniques.</p>
+        </div>
+
+        <div class="demos-grid">
+
+            <div class="demo-card">
+                <div class="video-container">
+                    <!-- Replace with actual YouTube video ID in production -->
+                    <iframe src="https://www.youtube.com/embed/u3-OsFD3d9o" frameborder="0" allowfullscreen></iframe>
+                </div>
+                <div class="demo-info">
+                    <h3>Vocal Fundamentals</h3>
+                    <p>Live teaching with students.</p>
+                </div>
+            </div>
+            <div class="demo-card">
+                <div class="video-container">
+                    <!-- Replace with actual YouTube video ID in production -->
+                    <iframe src="https://www.youtube.com/embed/aoG9aqZabXo" frameborder="0" allowfullscreen></iframe>
+                </div>
+                <div class="demo-info">
+                    <h3>Live Vocals</h3>
+                    <p>Basic vocal warm-ups and breathing exercises for singers.</p>
+                </div>
+            </div>
+            <div class="demo-card">
+                <div class="video-container">
+                    <!-- Replace with actual YouTube video ID in production -->
+                    <iframe src="https://www.youtube.com/embed/Qxfbi-9W3Y8" frameborder="0" allowfullscreen></iframe>
+                </div>
+                <div class="demo-info">
+                    <h3>Vocal Techniques</h3>
+                    <p>Basic vocal warm-ups and breathing exercises for singers.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="instrument-demos">
+    <div class="container">
+        <div class="section-header">
+            <h2>Guitar Demonstrations</h2>
+            <p>Conducted live and recorded guitar demonstrations showcasing musical techniques and tone variations.</p>
+        </div>
+
+        <div class="demos-grid">
+            <div class="demo-card">
+                <div class="video-container">
+                    <!-- Replace with actual YouTube video ID in production -->
+                    <iframe src="https://www.youtube.com/embed/ThGKXTFo3Fc" frameborder="0" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="youtube-channel">
+    <div class="container">
+        <div class="youtube-cta">
+            <div class="youtube-icon">
+                <i class="fab fa-youtube"></i>
+            </div>
+            <h2>Subscribe to Our YouTube Channel</h2>
+            <p>Follow our channel for regular updates, tutorials, and performance videos.</p>
+            <a href="#" class="btn btn-primary">Visit Our Channel</a>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <div class="container">
+        <div class="cta-content">
+            <h2>Experience Music Education at Its Best</h2>
+            <p>Join our community of musicians and start your musical journey today.</p>
+            <a href="{{ url_for('contact') }}" class="btn btn-primary btn-large">Contact Us to Learn More</a>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
